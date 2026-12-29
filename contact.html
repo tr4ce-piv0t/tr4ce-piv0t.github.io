@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en" class="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact // tr4ce_piv0t</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/style.css" />
+</head>
+<body class="text-zinc-200 antialiased min-h-screen flex flex-col">
+
+  <header class="border-b border-zinc-800/80 bg-zinc-950/80 backdrop-blur sticky top-0 z-10">
+    <div class="max-w-4xl mx-auto px-6 h-16 flex items-center justify-between">
+      <a href="index.html" class="font-mono font-semibold text-zinc-100 tracking-tight hover:text-emerald-400 transition">
+        <span class="text-emerald-400">&gt;</span> tr4ce_piv0t
+      </a>
+      <nav class="flex gap-6 text-sm font-mono">
+        <a href="index.html" class="text-zinc-400 hover:text-zinc-100 transition">~/home</a>
+        <a href="about.html" class="text-zinc-400 hover:text-zinc-100 transition">~/about</a>
+        <a href="contact.html" class="text-emerald-400">~/contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="flex-1 max-w-4xl mx-auto px-6 py-16 w-full">
+    <div class="font-mono text-xs text-emerald-400 mb-3">// reach_out</div>
+    <h1 class="text-3xl sm:text-4xl font-semibold tracking-tight text-zinc-100 mb-4">
+      Contact
+    </h1>
+    <p class="text-zinc-400 max-w-xl mb-10 leading-relaxed">
+      If you received a disclosure report from me, need clarification on a finding, or want to coordinate privately, please use one of the channels below.
+    </p>
+
+    <div class="space-y-4 max-w-2xl">
+      <div class="research-card p-6 rounded-xl border flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+        <div>
+          <div class="font-mono text-xs text-zinc-500 mb-1">EMAIL</div>
+          <a href="mailto:tr4ce_piv0t@protonmail.com" class="font-mono text-zinc-100 hover:text-emerald-400 transition">
+            tr4ce_piv0t@protonmail.com
+          </a>
+        </div>
+        <span class="text-xs font-mono text-zinc-500">Preferred for reports</span>
+      </div>
+
+      <div class="research-card p-6 rounded-xl border">
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+          <div>
+            <div class="font-mono text-xs text-zinc-500">PGP PUBLIC KEY</div>
+            <p class="text-xs text-zinc-400 mt-1">
+              Load the key first to inspect, copy, or download it.
+            </p>
+          </div>
+
+          <button
+            id="pgp-view-btn"
+            type="button"
+            aria-expanded="false"
+            aria-controls="pgp-panel"
+            class="text-xs font-mono px-3 py-1.5 rounded bg-emerald-500/15 hover:bg-emerald-500/25 border border-emerald-500/40 text-emerald-400 transition shrink-0"
+          >
+            Load &amp; View Key
+          </button>
+        </div>
+
+        <div id="pgp-panel" data-key-src="assets/tr4ce_piv0t.asc" class="hidden mt-4 space-y-3">
+          <div id="pgp-actions" class="hidden flex flex-wrap items-center gap-2">
+            <button
+              id="pgp-copy-btn"
+              type="button"
+              class="copy-btn text-xs font-mono px-2.5 py-1 rounded bg-zinc-800 hover:bg-zinc-700 text-zinc-200 transition"
+            >
+              Copy Key
+            </button>
+            <button
+              id="pgp-download-btn"
+              type="button"
+              data-filename="tr4ce_piv0t.asc"
+              class="text-xs font-mono px-2.5 py-1 rounded bg-emerald-500/15 hover:bg-emerald-500/25 border border-emerald-500/40 text-emerald-400 transition"
+            >
+              Download .asc
+            </button>
+          </div>
+
+          <pre
+            id="pgp-output"
+            class="pgp-key-text font-mono text-xs bg-zinc-950 border border-zinc-800 rounded-lg p-4 overflow-x-auto max-h-72 leading-relaxed whitespace-pre-wrap"
+          ></pre>
+        </div>
+
+        <!-- Fallback -->
+        <script id="pgp-inline-key" type="text/plain">
+-----BEGIN PGP PUBLIC KEY BLOCK-----
+
+xjMEazPfaxYJKwYBBAHaRw8BAQdAJRlSNnx7OKv4zOEBPrpRdWxHfMrUaXPW
+IqE78mjnYHbNI3RyNGNlX3BpdjB0IDx0cjRjZS1waXYwdEBnaXRodWIuaW8+
+wsATBBMWCgCFBYJrM99rAwsJBwkQgBhDq+SJ2FxFFAAAAAAAHAAgc2FsdEBu
+b3RhdGlvbnMub3BlbnBncGpzLm9yZw/lcBdFdYqxYNanxeXA8rP0590IgIHb
+k6hxUdf2bGmzBRUKCA4MBBYAAgECGQECmwMCHgEWIQQ4GQNZw6Mo14Hd9PqA
+GEOr5InYXAAA1+AA/13PXT0E1xjHkZUIhpYcnhrHn7GNrqPusCHgYyv6woiL
+AP9pWZF/H1GZ+QQCN60eIBzcDga1k0drJhgkHgJBMB3GDM44BGsz32sSCisG
+AQQBl1UBBQEBB0AQgniHfBk41bdnhSe3HzBfCFx+oQWDW29YITN4eAZbQAMB
+CAfCvgQYFgoAcAWCazPfawkQgBhDq+SJ2FxFFAAAAAAAHAAgc2FsdEBub3Rh
+dGlvbnMub3BlbnBncGpzLm9yZ6nnWZjLkGB5K+BUAyjb7C9RO2++a/Pry4nH
+ls0A5WMSApsMFiEEOBkDWcOjKNeB3fT6gBhDq+SJ2FwAAKuJAP9xTWeM8p5c
+ooQ0BPzRnesAQ3S2AvH/KEE51vrMfNHtMQEAuvyfsOJ+s1AIkC8+ke3tt6yq
+XVmCMZTNtSQ9oPKINAY=
+=AWje
+-----END PGP PUBLIC KEY BLOCK-----
+
+        </script>
+      </div>
+
+      <div class="research-card p-6 rounded-xl border flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+        <div>
+          <div class="font-mono text-xs text-zinc-500 mb-1">SIGNAL</div>
+          <span class="font-mono text-zinc-300">Username on request via email</span>
+        </div>
+        <span class="text-xs font-mono text-zinc-500">E2E encrypted</span>
+      </div>
+
+      <div class="research-card p-6 rounded-xl border flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+        <div>
+          <div class="font-mono text-xs text-zinc-500 mb-1">MATRIX</div>
+          <span class="font-mono text-zinc-300">@tr4ce_piv0t:matrix.org</span>
+        </div>
+        <span class="text-xs font-mono text-zinc-500">Federated / E2E</span>
+      </div>
+
+  <footer class="border-t border-zinc-800/80 py-6">
+    <div class="max-w-4xl mx-auto px-6 flex flex-col sm:flex-row justify-between items-center gap-2 text-xs font-mono text-zinc-500">
+      <span>&copy; 2026 tr4ce_piv0t</span>
+      <span>Built for responsible disclosure &amp; OSINT research.</span>
+    </div>
+  </footer>
+
+  <script src="assets/app.js" defer></script>
+  <script src="assets/pgp.js" defer></script>
+</body>
+</html>

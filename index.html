@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en" class="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>tr4ce_piv0t // OSINT &amp; Security Research</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/style.css" />
+</head>
+<body class="text-zinc-200 antialiased min-h-screen flex flex-col">
+
+  <header class="border-b border-zinc-800/80 bg-zinc-950/80 backdrop-blur sticky top-0 z-10">
+    <div class="max-w-4xl mx-auto px-6 h-16 flex items-center justify-between">
+      <a href="index.html" class="font-mono font-semibold text-zinc-100 tracking-tight hover:text-emerald-400 transition">
+        <span class="text-emerald-400">&gt;</span> tr4ce_piv0t
+      </a>
+      <nav class="flex gap-6 text-sm font-mono">
+        <a href="index.html" class="text-emerald-400">~/home</a>
+        <a href="about.html" class="text-zinc-400 hover:text-zinc-100 transition">~/about</a>
+        <a href="contact.html" class="text-zinc-400 hover:text-zinc-100 transition">~/contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="flex-1 max-w-4xl mx-auto px-6 py-20 w-full">
+    <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-zinc-900 border border-zinc-800 text-xs font-mono text-emerald-400 mb-8">
+      <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
+      Independent OSINT &amp; Responsible Disclosure
+    </div>
+
+    <h1 class="text-4xl sm:text-5xl font-semibold tracking-tight text-zinc-100 leading-tight mb-6">
+      Searching exposed data.<br />
+      <span class="text-zinc-500">Helping fix them quietly.</span>
+    </h1>
+
+    <p class="text-lg text-zinc-400 max-w-2xl leading-relaxed mb-12">
+      My mission is simple: identify unintentionally exposed data, misconfigurations, and open-source intelligence risks before malicious actors do, and report them privately, clearly, and without noise.
+    </p>
+
+    <div class="grid sm:grid-cols-3 gap-6 mt-12">
+      <div class="research-card p-6 rounded-xl border">
+        <div class="font-mono text-emerald-400 text-sm mb-2">01 // Passive Recon</div>
+        <h2 class="font-medium text-zinc-100 mb-2">Public Data Only</h2>
+        <p class="text-sm text-zinc-400 leading-relaxed">
+          All research relies strictly on publicly accessible information, metadata, and open-source footprints. No invasive exploitation.
+        </p>
+      </div>
+
+      <div class="research-card p-6 rounded-xl border">
+        <div class="font-mono text-emerald-400 text-sm mb-2">02 // Verification</div>
+        <h2 class="font-medium text-zinc-100 mb-2">Sensitive Findings</h2>
+        <p class="text-sm text-zinc-400 leading-relaxed">
+          Every exposure is verified manually to ensure zero false positives and clear remediation steps.
+        </p>
+      </div>
+
+      <div class="research-card p-6 rounded-xl border">
+        <div class="font-mono text-emerald-400 text-sm mb-2">03 // Disclosure</div>
+        <h2 class="font-medium text-zinc-100 mb-2">Responsible &amp; Private</h2>
+        <p class="text-sm text-zinc-400 leading-relaxed">
+          Findings are communicated directly to the affected organization or maintainer, giving them time to secure their assets.
+        </p>
+      </div>
+    </div>
+
+    <div class="mt-12 flex flex-wrap gap-4">
+      <a href="about.html" class="px-5 py-2.5 rounded-lg bg-emerald-500 hover:bg-emerald-400 text-zinc-950 font-medium text-sm transition">
+        Read more about me
+      </a>
+      <a href="contact.html" class="px-5 py-2.5 rounded-lg bg-zinc-900 hover:bg-zinc-800 border border-zinc-700 text-zinc-200 font-medium text-sm transition">
+        Get in touch
+      </a>
+    </div>
+  </main>
+
+  <footer class="border-t border-zinc-800/80 py-6">
+    <div class="max-w-4xl mx-auto px-6 flex flex-col sm:flex-row justify-between items-center gap-2 text-xs font-mono text-zinc-500">
+      <span>&copy; 2026 tr4ce_piv0t</span>
+      <span>Built for responsible disclosure &amp; OSINT research.</span>
+    </div>
+  </footer>
+
+  <script src="assets/app.js" defer></script>
+</body>
+</html>

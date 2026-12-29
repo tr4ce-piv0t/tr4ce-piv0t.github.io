@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en" class="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="robots" content="noindex, nofollow" />
+  <title>Reward // tr4ce_piv0t</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/style.css" />
+</head>
+<body class="text-zinc-200 antialiased min-h-screen flex flex-col">
+
+  <!-- Minimal Header -->
+  <header class="border-b border-zinc-800/80 bg-zinc-950/80 backdrop-blur">
+    <div class="max-w-3xl mx-auto px-6 h-16 flex items-center justify-between">
+      <span class="font-mono font-semibold text-zinc-100 tracking-tight">
+        <span class="text-emerald-400">&gt;</span> tr4ce_piv0t
+      </span>
+      <span class="font-mono text-xs text-zinc-500">private // reward</span>
+    </div>
+  </header>
+
+  <!-- Main Content -->
+  <main class="flex-1 max-w-3xl mx-auto px-6 py-16 w-full">
+    <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-zinc-900 border border-zinc-800 text-xs font-mono text-emerald-400 mb-6">
+      Voluntary Recognition &amp; Bounty
+    </div>
+
+    <h1 class="text-3xl sm:text-4xl font-semibold tracking-tight text-zinc-100 mb-4">
+      Reward / Thank You
+    </h1>
+    <p class="text-zinc-400 leading-relaxed mb-10">
+      Thank you for supporting independent security research, every contribution helps cover my research time, tooling, and infrastructure so I can keep identifying and reporting exposed risks responsibly. <strong class="text-zinc-200 font-medium">Monero (XMR)</strong> is preferred for privacy, though Bitcoin (on-chain, Lightning, and Silent Payments), Litecoin, and traditional payment methods are also gladly accepted.
+    </p>
+
+    <!-- Switcher Tabs -->
+    <div role="tablist" aria-label="Payment methods" class="flex flex-wrap gap-2 mb-6">
+      <button
+        type="button"
+        role="tab"
+        data-reward-tab="xmr"
+        aria-selected="true"
+        class="reward-tab font-mono text-xs px-3.5 py-2 rounded-lg border transition bg-emerald-500/15 border-emerald-500/40 text-emerald-400"
+      >
+        XMR (Preferred)
+      </button>
+      <button
+        type="button"
+        role="tab"
+        data-reward-tab="btc"
+        aria-selected="false"
+        class="reward-tab font-mono text-xs px-3.5 py-2 rounded-lg border transition bg-zinc-900 border-zinc-800 text-zinc-400 hover:text-zinc-200"
+      >
+        BTC
+      </button>
+      <button
+        type="button"
+        role="tab"
+        data-reward-tab="ltc"
+        aria-selected="false"
+        class="reward-tab font-mono text-xs px-3.5 py-2 rounded-lg border transition bg-zinc-900 border-zinc-800 text-zinc-400 hover:text-zinc-200"
+      >
+        LTC
+      </button>
+      <button
+        type="button"
+        role="tab"
+        data-reward-tab="other"
+        aria-selected="false"
+        class="reward-tab font-mono text-xs px-3.5 py-2 rounded-lg border transition bg-zinc-900 border-zinc-800 text-zinc-400 hover:text-zinc-200"
+      >
+        Traditional
+      </button>
+    </div>
+
+    <!-- Panels -->
+    <div class="space-y-4">
+      <!-- Monero Panel -->
+      <section data-reward-panel="xmr" class="research-card p-6 rounded-xl border border-emerald-500/40">
+        <div class="flex items-center justify-between mb-3">
+          <div class="flex items-center gap-2">
+            <span class="font-mono text-sm font-medium text-zinc-100">Monero (XMR)</span>
+            <span class="text-[11px] font-mono px-2 py-0.5 rounded bg-emerald-500/15 text-emerald-400 border border-emerald-500/30">
+              Preferred
+            </span>
+          </div>
+          <span class="text-xs font-mono text-zinc-500">Private</span>
+        </div>
+        <div class="flex items-center gap-3 bg-zinc-950 border border-zinc-800 rounded-lg px-4 py-3">
+          <code id="xmr-addr" class="font-mono text-xs sm:text-sm text-emerald-400 break-all flex-1">47eGrDLhuARHwTNG57YK6s2BBwBcicRazbRiVRC6wSFrLreZP84Np8AMWHaQjTXSMQNJGUmSKsCjUTJH8rP9jN9KBmSZvsX</code>
+          <button type="button" data-copy-target="xmr-addr" class="copy-btn text-xs font-mono px-2.5 py-1 rounded bg-zinc-800 hover:bg-zinc-700 text-zinc-200 transition shrink-0">
+            Copy
+          </button>
+        </div>
+      </section>
+
+      <!-- Bitcoin Panel (On-Chain + Lightning + Silent Payment) -->
+      <section data-reward-panel="btc" class="hidden space-y-4">
+        <div class="research-card p-6 rounded-xl border">
+          <div class="flex items-center justify-between mb-2">
+            <span class="font-mono text-sm font-medium text-zinc-100">Bitcoin (BTC)</span>
+            <span class="text-xs font-mono text-zinc-500">Mainnet / On-Chain</span>
+          </div>
+          <div class="flex items-center gap-3 bg-zinc-950 border border-zinc-800 rounded-lg px-4 py-3">
+            <code id="btc-addr" class="font-mono text-xs sm:text-sm text-emerald-400 break-all flex-1"></code>
+            <button type="button" data-copy-target="btc-addr" class="copy-btn text-xs font-mono px-2.5 py-1 rounded bg-zinc-800 hover:bg-zinc-700 text-zinc-200 transition shrink-0">
+              Copy
+            </button>
+          </div>
+        </div>
+
+        <div class="research-card p-6 rounded-xl border">
+          <div class="flex items-center justify-between mb-2">
+            <span class="font-mono text-sm font-medium text-zinc-100">Bitcoin Lightning</span>
+            <span class="text-xs font-mono text-zinc-500">Instant / Low Fee</span>
+          </div>
+          <div class="flex items-center gap-3 bg-zinc-950 border border-zinc-800 rounded-lg px-4 py-3">
+            <code id="btc-ln-addr" class="font-mono text-xs sm:text-sm text-emerald-400 break-all flex-1">stylishfold9427@cake.cash</code>
+            <button type="button" data-copy-target="btc-ln-addr" class="copy-btn text-xs font-mono px-2.5 py-1 rounded bg-zinc-800 hover:bg-zinc-700 text-zinc-200 transition shrink-0">
+              Copy
+            </button>
+          </div>
+        </div>
+
+        <div class="research-card p-6 rounded-xl border">
+          <div class="flex items-center justify-between mb-2">
+            <span class="font-mono text-sm font-medium text-zinc-100">Bitcoin Silent Payment</span>
+            <span class="text-xs font-mono text-zinc-500">BIP-352</span>
+          </div>
+          <div class="flex items-center gap-3 bg-zinc-950 border border-zinc-800 rounded-lg px-4 py-3">
+            <code id="btc-sp-addr" class="font-mono text-xs sm:text-sm text-emerald-400 break-all flex-1">sp1qqvlaq6lu9cad30ufqqmf4ppkq44p44kv9duqds6hzkyvpt6y7dvwuq74apktdwpwwx00k8nzyxlsd40ez3zalyv7uprsy6kwcsddnsnc9sptykdg</code>
+            <button type="button" data-copy-target="btc-sp-addr" class="copy-btn text-xs font-mono px-2.5 py-1 rounded bg-zinc-800 hover:bg-zinc-700 text-zinc-200 transition shrink-0">
+              Copy
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <!-- Litecoin Panel -->
+      <section data-reward-panel="ltc" class="hidden research-card p-6 rounded-xl border">
+        <div class="flex items-center justify-between mb-3">
+          <span class="font-mono text-sm font-medium text-zinc-100">Litecoin (LTC)</span>
+          <span class="text-xs font-mono text-zinc-500">Mainnet</span>
+        </div>
+        <div class="flex items-center gap-3 bg-zinc-950 border border-zinc-800 rounded-lg px-4 py-3">
+          <code id="ltc-addr" class="font-mono text-xs sm:text-sm text-emerald-400 break-all flex-1">0x28825aD613cFD7f6Cb5402a2030A2aE502CE616e</code>
+          <button type="button" data-copy-target="ltc-addr" class="copy-btn text-xs font-mono px-2.5 py-1 rounded bg-zinc-800 hover:bg-zinc-700 text-zinc-200 transition shrink-0">
+            Copy
+          </button>
+        </div>
+      </section>
+
+      <!-- Traditional Alternatives Panel -->
+      <section data-reward-panel="other" class="hidden research-card p-6 rounded-xl border">
+        <div class="flex items-center justify-between mb-3">
+          <span class="font-mono text-sm font-medium text-zinc-100">Traditional Alternatives</span>
+          <span class="text-xs font-mono text-zinc-500">Arranged via email or other</span>
+        </div>
+        <p class="text-sm text-zinc-400 leading-relaxed mb-4">
+          Prefer a non-crypto option? All of the following are gladly accepted — please coordinate details securely using a private email address from your organization (e.g. <span class="font-mono text-zinc-200">security@organization.com</span>) or via one of the communication channels listen on <a href="https://tr4ce-piv0t.github.io/contact.html" class="text-emerald-400 hover:underline">tr4ce-piv0t.github.io/contact.html</a>:
+        </p>
+
+        <ul class="space-y-2.5 text-sm text-zinc-300">
+          <li class="flex items-start gap-2.5">
+            <span class="font-mono text-emerald-400 shrink-0">-</span>
+            <span><strong class="text-zinc-100 font-medium">Bank Transfer (SEPA / Wire)</strong> — details provided securely upon request</span>
+          </li>
+          <li class="flex items-start gap-2.5">
+            <span class="font-mono text-emerald-400 shrink-0">-</span>
+            <span><strong class="text-zinc-100 font-medium">PayPal</strong> — link or address shared via email</span>
+          </li>
+          <li class="flex items-start gap-2.5">
+            <span class="font-mono text-emerald-400 shrink-0">-</span>
+            <span><strong class="text-zinc-100 font-medium">Gift Cards / Vouchers</strong> — e.g. digital vouchers for common platforms</span>
+          </li>
+          <li class="flex items-start gap-2.5">
+            <span class="font-mono text-emerald-400 shrink-0">-</span>
+            <span><strong class="text-zinc-100 font-medium">Hall of Fame Mention</strong> — public credit as <span class="font-mono text-emerald-400">tr4ce_piv0t</span></span>
+          </li>
+          <li class="flex items-start gap-2.5">
+            <span class="font-mono text-emerald-400 shrink-0">-</span>
+            <span><strong class="text-zinc-100 font-medium">Written Thank-You / Reference Letter</strong> — confirmation of the responsible disclosure</span>
+          </li>
+          <li class="flex items-start gap-2.5">
+            <span class="font-mono text-emerald-400 shrink-0">-</span>
+            <span><strong class="text-zinc-100 font-medium">Swag / Merch</strong> — optional shipping arranged privately</span>
+          </li>
+        </ul>
+      </section>
+
+  <!-- Footer -->
+  <footer class="border-t border-zinc-800/80 py-6">
+    <div class="max-w-3xl mx-auto px-6 text-xs font-mono text-zinc-500 text-center">
+      &copy; 2026 tr4ce_piv0t &middot; This page is unlisted and shared only upon request.
+    </div>
+  </footer>
+
+  <script src="assets/app.js" defer></script>
+  <script src="assets/reward.js" defer></script>
+</body>
+</html>

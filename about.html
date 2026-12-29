@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en" class="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>About // tr4ce_piv0t</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/style.css" />
+</head>
+<body class="text-zinc-200 antialiased min-h-screen flex flex-col">
+
+  <header class="border-b border-zinc-800/80 bg-zinc-950/80 backdrop-blur sticky top-0 z-10">
+    <div class="max-w-4xl mx-auto px-6 h-16 flex items-center justify-between">
+      <a href="index.html" class="font-mono font-semibold text-zinc-100 tracking-tight hover:text-emerald-400 transition">
+        <span class="text-emerald-400">&gt;</span> tr4ce_piv0t
+      </a>
+      <nav class="flex gap-6 text-sm font-mono">
+        <a href="index.html" class="text-zinc-400 hover:text-zinc-100 transition">~/home</a>
+        <a href="about.html" class="text-emerald-400">~/about</a>
+        <a href="contact.html" class="text-zinc-400 hover:text-zinc-100 transition">~/contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="flex-1 max-w-4xl mx-auto px-6 py-16 w-full">
+    <div class="font-mono text-xs text-emerald-400 mb-3">// whoami</div>
+    <h1 class="text-3xl sm:text-4xl font-semibold tracking-tight text-zinc-100 mb-8">
+      About <span class="font-mono">tr4ce_piv0t</span>
+    </h1>
+
+    <div class="space-y-10 max-w-2xl">
+      <section>
+        <h2 class="text-lg font-medium text-zinc-100 mb-3">What I Do</h2>
+        <p class="text-zinc-400 leading-relaxed mb-4">
+          I am an independent security researcher focused on <strong class="text-zinc-200 font-medium">Open-Source Intelligence (OSINT)</strong>, passive reconnaissance, and misconfiguration discovery. Much of my work involves connecting public dots, such as accidentally exposed groups, forgotten subdomains, public repositories, or metadata leaks, and assessing whether they pose a privacy or security risk.
+        </p>
+        <p class="text-zinc-400 leading-relaxed">
+          When I find something that shouldn't be public, I document the exact issue, keep proof-of-concept steps strictly minimal, and send a concise report so the owner can close the gap.
+        </p>
+      </section>
+
+      <section>
+        <h2 class="text-lg font-medium text-zinc-100 mb-3">Why I Do It</h2>
+        <p class="text-zinc-400 leading-relaxed mb-4">
+          Most real-world data leaks don't start with complex zero-day exploits. They start with an overlooked permission toggle, an indexed directory, or a legacy service left open to the internet.
+        </p>
+        <p class="text-zinc-400 leading-relaxed">
+          I believe the internet gets safer when curious people report these issues in good faith instead of exploiting or ignoring them. Doing this independently lets me stay objective, keep learning, and help organizations protect their own and users' data.
+        </p>
+      </section>
+
+      <section class="research-card p-6 rounded-xl border">
+        <h2 class="font-mono text-sm text-emerald-400 mb-4">// Focus Areas</h2>
+        <ul class="grid sm:grid-cols-2 gap-3 text-sm text-zinc-300 font-mono">
+          <li class="flex items-center gap-2"><span class="text-emerald-400">-</span> Public Exposure Audits</li>
+          <li class="flex items-center gap-2"><span class="text-emerald-400">-</span> OSINT</li>
+          <li class="flex items-center gap-2"><span class="text-emerald-400">-</span> Misconfigured Access Controls</li>
+          <li class="flex items-center gap-2"><span class="text-emerald-400">-</span> Responsible Disclosure</li>
+        </ul>
+      </section>
+    </div>
+  </main>
+
+  <footer class="border-t border-zinc-800/80 py-6">
+    <div class="max-w-4xl mx-auto px-6 flex flex-col sm:flex-row justify-between items-center gap-2 text-xs font-mono text-zinc-500">
+      <span>&copy; 2026 tr4ce_piv0t</span>
+      <span>Built for responsible disclosure &amp; OSINT research.</span>
+    </div>
+  </footer>
+
+  <script src="assets/app.js" defer></script>
+</body>
+</html>

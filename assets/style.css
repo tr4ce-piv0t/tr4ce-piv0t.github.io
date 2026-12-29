@@ -1,0 +1,37 @@
+:root {
+    --bg-surface: #09090b;
+    --bg-card: rgba(24, 24, 27, 0.6);
+    --border-subtle: #27272a;
+    --acent: #34d399;
+}
+
+@layer base{
+    html.dark {
+        color-scheme: dark;
+    }
+
+    body {
+        background-color: var(--bg-surface);
+        font-family: 'Inter', sans-serif;
+    }
+
+    code,
+    pre,
+    .font-mono {
+        font-family: 'JetBrains Mono', monospace;
+    }
+}
+
+.research-card {
+    background-color: var(--bg-card);
+    border-color: var(--border-subtle);
+}
+
+.copy.btn[data-copied='true'] {
+    background-color: #059669;
+    color: #09090b;
+}
+
+.pgp-key-text {
+  color: var(--accent);
+}
